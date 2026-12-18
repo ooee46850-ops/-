@@ -1,0 +1,6 @@
+{
+  "name": "لَفَّة",
+  "description": "تطبيق ريلز وترفيه سريع قابل للتثبيت من المتصفح، يعرض لك كل فيديو مرة واحدة فقط دون تكرار مع بحث شامل في الأرشيف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
